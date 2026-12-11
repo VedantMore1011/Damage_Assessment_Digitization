@@ -1,0 +1,12 @@
+# local database and uploaded photos (may contain survey data)
+assessments.db
+photos/
+
+# dataset (download separately, see README)
+data/*
+!data/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
