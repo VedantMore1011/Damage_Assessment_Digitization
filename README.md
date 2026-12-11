@@ -35,7 +35,7 @@ Demo logins: `admin / admin123`, `officer / officer123`, `surveyor / surveyor123
 
 ## Dataset
 Global Active Archive of Large Flood Events, Dartmouth Flood Observatory (University of Colorado):
-https://floodobservatory.colorado.edu/Archives/index.html
+https://data.humdata.org/dataset/global-active-archive-of-large-flood-events-dfo
 
 The dataset is not included. Download it, then place the `.dbf` (or a `.csv` / `.xlsx`) file in the `data/` folder. The app filters it to India.
 
