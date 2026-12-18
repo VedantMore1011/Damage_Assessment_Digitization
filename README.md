@@ -34,7 +34,7 @@ Python, Streamlit, Pandas, Plotly, SQLite, dbfread
 Demo logins: `admin / admin123`, `officer / officer123`, `surveyor / surveyor123`. **Change these before any real use.**
 
 ## Dataset
-Global Active Archive of Large Flood Events, Dartmouth Flood Observatory (University of Colorado):
+Global Active Archive of Large Flood Event,Humanitarian Data Exchange:
 https://data.humdata.org/dataset/global-active-archive-of-large-flood-events-dfo
 
 The dataset is not included. Download it, then place the `.dbf` (or a `.csv` / `.xlsx`) file in the `data/` folder. The app filters it to India.
